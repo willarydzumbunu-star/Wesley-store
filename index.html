@@ -1,218 +1,381 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wesley Store | Marketplace</title>
-<meta name="description" content="Wesley Store connects suppliers and customers in one marketplace. Suppliers list products, customers shop and buy, and sales are completed securely through the platform.">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Wesley Store connects suppliers and customers in one marketplace. Suppliers list products, customers shop and buy, and sales are completed securely through the platform.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://willarydzumbunu-star.github.io/Wesley-store/">
 <meta property="og:title" content="Wesley Store | Supplier & Customer Marketplace">
 <meta property="og:description" content="Suppliers list products, customers shop and buy. Wesley Store connects both sides and earns a commission on every completed sale.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://willarydzumbunu-star.github.io/Wesley-store/">
-<meta name="google-site-verification" content="cPSr5jQkUu2WTT__8SQui33kJn_tUGVlAhbh1idfKyQ" />
+<meta property="og:url" content="https://willarydzumbunu-star.github.io/Wesley-store/"><meta name="google-site-verification" content="cPSr5jQkUu2WTT__8SQui33kJn_tUGVlAhbh1idfKyQ" />
+<meta name="theme-color" content="#07101e">
+<title>Wesley Store | Zimbabwe Online Shopping</title>
 <style>
-:root{--bg:#07111f;--panel:#101f32;--blue:#168cff;--cyan:#42d9ff;--white:#f5f8ff;--muted:#9aabc0;--green:#19c887}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
-header{padding:17px 5%;display:flex;align-items:center;justify-content:space-between;background:#0c1b2d;position:sticky;top:0;z-index:5;border-bottom:1px solid #20334b}
-.logo{font-size:23px;font-weight:900;color:var(--cyan)}
-.logo span{color:white}
-nav a{color:white;text-decoration:none;margin-left:14px;font-size:13px}
-.hero{padding:65px 6%;background:linear-gradient(90deg,#07111fef,#07111f9c),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400') center/cover}
-.hero h1{font-size:clamp(35px,6vw,62px);margin:0 0 15px}
-.hero h1 span{color:var(--cyan)}
-.hero p{color:#d2ddec;max-width:520px;line-height:1.7}
-.trust{color:var(--cyan)!important;font-weight:bold}
-.btn{display:inline-block;border:0;border-radius:9px;padding:13px 18px;background:var(--blue);color:white;font-weight:bold;text-decoration:none;cursor:pointer}
-.btn.secondary{background:#20344d}
-.section{padding:35px 5%}
-.section h2{font-size:27px}
-.muted{color:var(--muted);line-height:1.6}
-.search{width:100%;padding:14px;border-radius:9px;border:1px solid #29405b;background:#0d1c2e;color:white;margin:12px 0}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 22px}
-.filters button{background:#172a40;color:white;border:1px solid #29405b;border-radius:20px;padding:9px 15px;cursor:pointer}
-.filters button.active{background:var(--blue)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.product{background:var(--panel);border:1px solid #20364f;border-radius:14px;overflow:hidden}
-.product img{width:100%;height:190px;object-fit:cover;object-position:top;background:#172a40}
-.product-info{padding:15px}
-.product h3{margin:5px 0 8px;font-size:17px}
-.price{font-size:22px;font-weight:bold;color:var(--cyan)}
-.supplier{font-size:12px;color:var(--muted);margin:8px 0 14px}
-.product .btn{width:100%;text-align:center}
-.view-link{display:block;text-align:center;margin-top:10px;color:var(--muted);font-size:13px}
-.panel{background:var(--panel);padding:22px;border:1px solid #20364f;border-radius:14px;margin-top:18px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px}
-.step{padding:17px;background:#14263b;border-radius:10px}
-.step strong{color:var(--cyan)}
-label{display:block;margin:13px 0 6px;color:#c9d6e6;font-size:14px}
-input,textarea,select{width:100%;padding:13px;border-radius:8px;border:1px solid #304762;background:#091727;color:white}
-textarea{min-height:90px;resize:vertical}
-.notice{border-left:4px solid var(--green);padding:13px;background:#102a2b;color:#d8fff0;line-height:1.6}
-footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #20334b}
-.small{font-size:12px;color:var(--muted);line-height:1.6}
-@media(max-width:600px){nav a{margin-left:7px;font-size:11px}.hero{padding:48px 6%}}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#00cfff;--bg:#07101e;--panel:#101d30;--muted:#a6b5ca}
+body{background:var(--bg);color:#fff;font-family:Arial,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.topbar{background:#06101d;padding:10px;text-align:center;color:#b9d7e8;font-size:12px}
+header{position:sticky;top:0;z-index:10;background:#091629ee;
+backdrop-filter:blur(15px);border-bottom:1px solid #1a3855;
+padding:16px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:900;color:var(--blue);letter-spacing:1px}
+.logo small{display:block;color:#a5b6ca;font-size:9px;letter-spacing:3px;margin-top:4px}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{border:0;padding:12px 16px;border-radius:8px;font-weight:bold}
+.blue{background:var(--blue);color:#00121b}
+.dark{background:#172b43;color:white;border:1px solid #31506c}
+.hero{min-height:440px;padding:65px 8%;display:flex;align-items:center;
+background:linear-gradient(90deg,#050b17 5%,#071629e8 53%,#07162955),
+url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600') center/cover}
+.hero-content{max-width:590px}
+.eyebrow{color:var(--blue);font-size:12px;letter-spacing:3px;margin-bottom:20px}
+.hero h1{font-size:clamp(42px,7vw,70px);line-height:1.06;margin-bottom:18px}
+.hero h1 span{color:var(--blue)}
+.hero p{color:#c4d2e4;line-height:1.8;max-width:470px}
+.hero .btn{display:inline-block;text-decoration:none;margin-top:25px}
+.trust{display:flex;justify-content:center;gap:35px;flex-wrap:wrap;
+padding:20px;background:#0b192b;border-bottom:1px solid #203650;
+color:#c1d3e6;font-size:13px}
+.trust span{color:var(--blue)}
+main{padding:55px 6%}
+.section-title{font-size:29px;margin-bottom:9px}
+.section-title span{color:var(--blue)}
+.sub{color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:25px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
+.search{flex:1;min-width:200px;padding:14px;background:#101d30;
+border:1px solid #2b4562;border-radius:9px;color:white;outline:none}
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:27px}
+.categories button{background:#12243a;color:#d5e5f6;
+border:1px solid #29425d;padding:10px 16px;border-radius:25px}
+.categories button.active{background:var(--blue);color:#00121b;border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.product{background:var(--panel);border:1px solid #203c59;border-radius:13px;overflow:hidden;transition:.25s}
+.product:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:0 12px 30px #00bfff17}
+.photo{height:220px;background:#15253a;position:relative}
+.photo img{width:100%;height:100%;object-fit:contain;background:#fff}
+.stock{position:absolute;top:12px;left:12px;background:#07192bdf;
+color:#71e7ff;font-size:10px;padding:7px 9px;border-radius:5px}
+.info{padding:17px}
+.supplier{font-size:10px;color:var(--blue);letter-spacing:1px;text-transform:uppercase}
+.info h3{font-size:16px;margin:9px 0}
+.info p{font-size:12px;color:var(--muted);line-height:1.6;min-height:38px}
+.price{font-size:23px;font-weight:bold;margin:15px 0;color:#fff}
+.price small{font-size:10px;color:#91a6bd;font-weight:normal}
+.card-actions{display:flex;gap:8px}
+.card-actions button,.card-actions a{flex:1;text-align:center;text-decoration:none;
+padding:11px 7px;border-radius:7px;border:0;font-size:12px;font-weight:bold}
+.add{background:var(--blue);color:#00121b}
+.source{background:#1b3049;color:#d8e9fa}
+.supplier-note{font-size:10px;color:#8fa4bb;margin-top:12px;line-height:1.5}
+.empty{color:var(--muted);padding:30px}
+.notice{margin:30px 0;padding:20px;border:1px solid #36536f;
+background:#0e1d30;border-radius:10px;color:#bfd0e2;line-height:1.7;font-size:13px}
+.contact{background:linear-gradient(120deg,#073a5b,#0d1b30);
+padding:40px 7%;border-radius:15px;margin:25px 0;text-align:center}
+.contact h2{font-size:28px;margin-bottom:12px}
+.contact p{color:#c3d9e9;line-height:1.7}
+.contact a{display:inline-block;margin-top:20px;text-decoration:none}
+footer{padding:35px 6%;background:#040b15;color:#91a6bd;text-align:center;font-size:12px;line-height:2}
+footer strong{color:var(--blue)}
+.cart-overlay{display:none;position:fixed;inset:0;background:#000b;z-index:30;justify-content:flex-end}
+.cart-overlay.open{display:flex}
+.cart-panel{width:min(100%,440px);height:100%;overflow:auto;background:#0c192b;padding:23px}
+.cart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.close{background:none;color:white;border:0;font-size:29px}
+.cart-line{display:flex;justify-content:space-between;gap:12px;
+padding:14px 0;border-bottom:1px solid #294057}
+.cart-line small{color:var(--muted)}
+.qty{display:flex;gap:9px;align-items:center;margin-top:8px}
+.qty button{background:#1c3550;color:white;border:0;padding:5px 10px;border-radius:5px}
+.remove{color:#ff9090;background:none;border:0;margin-top:6px;font-size:11px}
+.total{font-size:22px;color:var(--blue);margin:23px 0}
+.field{display:block;margin:15px 0}
+.field label{display:block;color:#aebfd1;font-size:12px;margin-bottom:7px}
+.field input,.field select{width:100%;padding:13px;border:1px solid #29445e;
+border-radius:8px;background:#101f33;color:white}
+.order{width:100%;background:#19c879;color:#001b0e;border:0;
+padding:16px;border-radius:8px;font-weight:bold}
+.disclaimer{font-size:11px;color:#9eafc3;line-height:1.6;margin:14px 0}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){
+ header{padding:13px 4%}.logo{font-size:19px}
+ .hero{min-height:390px;padding:45px 7%}
+ main{padding:40px 4%}
+ .grid{gap:11px}
+ .photo{height:145px}
+ .info{padding:11px}
+ .info h3{font-size:14px}
+ .price{font-size:19px}
+ .card-actions{flex-direction:column}
+ .card-actions button,.card-actions a{padding:10px}
+ .trust{gap:13px;font-size:11px}
+}
 </style>
 </head>
 <body>
 
+<div class="topbar">🇿🇼 Proudly serving Zimbabwe · Orders via WhatsApp</div>
+
 <header>
- <div class="logo">WESLEY<span> STORE.</span></div>
- <nav>
-  <a href="#products">Shop</a>
-  <a href="#suppliers">Sell</a>
-  <a href="#how">How it works</a>
- </nav>
+ <div class="logo">WESLEY STORE.<small>SHOP SMART. LIVE BETTER.</small></div>
+ <div class="actions">
+  <button class="btn dark" onclick="openCart()">🛒 <span id="count">0</span></button>
+  <a class="btn blue" href="https://wa.me/263786051813" style="text-decoration:none">Contact</a>
+ </div>
 </header>
 
 <section class="hero">
- <h1>Zimbabwe's Marketplace.<br><span>One Store. Many Suppliers.</span></h1>
- <p>Discover products from different suppliers. Shop directly through Wesley Store and support local businesses.</p>
- <p class="trust">Zimbabwe suppliers • Order on WhatsApp • EcoCash accepted</p>
- <a class="btn" href="#products">Explore Products</a>
- <a class="btn secondary" href="#suppliers">Become a Supplier</a>
-</section>
-
-<section class="section" id="products">
- <h2>Explore Products</h2>
- <p class="muted">Products listed by participating suppliers. Confirm stock and final price before payment.</p>
- <input class="search" id="search" placeholder="Search products..." oninput="renderProducts()">
- <div class="filters">
-  <button class="active" onclick="filter('All',this)">All</button>
-  <button onclick="filter('Fashion',this)">Fashion</button>
-  <button onclick="filter('Beauty',this)">Beauty</button>
-  <button onclick="filter('Electronics',this)">Electronics</button>
- </div>
- <div class="grid" id="productGrid"></div>
-</section>
-
-<section class="section" id="how">
- <h2>How Wesley Store Works</h2>
- <div class="steps">
-  <div class="step"><strong>01. Supplier</strong><p class="muted">A supplier registers and submits products and prices.</p></div>
-  <div class="step"><strong>02. Customer</strong><p class="muted">A customer finds a product and sends an order enquiry.</p></div>
-  <div class="step"><strong>03. Sale</strong><p class="muted">The supplier confirms availability and fulfils the order.</p></div>
-  <div class="step"><strong>04. Commission</strong><p class="muted">The supplier pays Wesley Store 8% after a successful sale.</p></div>
+ <div class="hero-content">
+  <div class="eyebrow">YOUR ONLINE SHOPPING DESTINATION</div>
+  <h1>Find what you <span>love.</span></h1>
+  <p>Discover selected products from Zimbabwean suppliers.
+  Shop fashion, electronics, beauty and everyday essentials.</p>
+  <a href="#shop" class="btn blue">Explore products →</a>
  </div>
 </section>
 
-<section class="section" id="suppliers">
- <h2>Become a Wesley Store Supplier</h2>
- <p class="muted">Do you sell products in Zimbabwe? Join our marketplace and connect with more customers.</p>
- <div class="panel">
-  <label>Business / supplier name</label>
-  <input id="business" placeholder="Enter your business name">
-  <label>Your name</label>
-  <input id="seller" placeholder="Your full name">
-  <label>WhatsApp number</label>
-  <input id="sellerPhone" placeholder="Example: 26377xxxxxxx">
-  <label>Products you sell</label>
-  <textarea id="sellerProducts" placeholder="Describe your products and prices"></textarea>
-  <label>Your location</label>
-  <input id="sellerLocation" placeholder="Example: Harare">
-  <button class="btn" style="margin-top:17px" onclick="registerSupplier()">Apply to become a supplier</button>
-  <p class="small">Supplier applications are reviewed before products are published.</p>
- </div>
-</section>
+<div class="trust">
+ <div><span>✦</span> Zimbabwean suppliers</div>
+ <div><span>✦</span> USD listed prices</div>
+ <div><span>✦</span> WhatsApp ordering</div>
+ <div><span>✦</span> Stock confirmation</div>
+</div>
 
-<section class="section">
- <h2>Our Marketplace Commission</h2>
- <div class="panel">
-  <div class="price">8% per successful sale</div>
-  <p class="muted">Wesley Store earns 8% for connecting suppliers with customers.</p>
-  <div class="notice">
-   Supplier commission payments are sent to the creator's EcoCash wallet:<br>
-   <strong>0786051813</strong>
+<main id="shop">
+ <h2 class="section-title">Discover <span>Products</span></h2>
+ <p class="sub">Browse real supplier listings. Confirm stock, options and final pricing before payment.</p>
+
+ <div class="toolbar">
+  <input id="search" class="search" placeholder="Search products..." oninput="render()">
+ </div>
+
+ <div class="categories" id="categories"></div>
+ <div class="grid" id="products"></div>
+
+ <div class="notice">
+  <strong>Important shopping information</strong><br>
+  Product prices below are copied from supplier listings and may change.
+  Wesley Store is an independent reseller in development, not an authorised
+  partner of the suppliers shown. We confirm availability and reseller terms
+  before accepting an order. Delivery charges are quoted separately.
+ </div>
+
+ <div class="contact">
+  <h2>Need help finding something?</h2>
+  <p>Contact Wesley Store directly. Ask about products, availability,
+  delivery and supplier options.</p>
+  <a class="btn blue" href="https://wa.me/263786051813">Chat with Wesley Store</a>
+ </div>
+</main>
+
+<div class="cart-overlay" id="cart">
+ <div class="cart-panel">
+  <div class="cart-head">
+   <h2>Your Shopping Bag</h2>
+   <button class="close" onclick="closeCart()">×</button>
   </div>
-  <p class="small">Example: On a $100 completed sale, Wesley Store earns $8 and the supplier keeps $92, before any separately agreed charges. Commission is due only after the sale is completed.</p>
+  <div id="cartItems"></div>
+  <div class="total">Listed subtotal: $<span id="total">0.00</span></div>
+  <p class="disclaimer">This is an indicative supplier-listed subtotal.
+  Stock, final supplier price and delivery must be confirmed before payment.</p>
+
+  <div class="field">
+   <label>Your name</label>
+   <input id="customer" placeholder="Enter your name">
+  </div>
+  <div class="field">
+   <label>Your delivery area / town</label>
+   <input id="location" placeholder="e.g. Harare, Bulawayo">
+  </div>
+  <div class="field">
+   <label>Preferred delivery method</label>
+   <select id="delivery">
+    <option>Delivery - quote required</option>
+    <option>Supplier pickup - subject to confirmation</option>
+    <option>Discuss with me</option>
+   </select>
+  </div>
+  <button class="order" onclick="checkout()">Send order on WhatsApp</button>
  </div>
-</section>
+</div>
 
 <footer>
- <div class="logo">WESLEY STORE</div>
- <p>Connecting Zimbabwean suppliers with customers.</p>
- <p>Creator contact: WhatsApp 0786051813</p>
- <p class="small">Prices and stock are subject to supplier confirmation. Wesley Store currently coordinates orders and commission manually.</p>
+ <strong>WESLEY STORE.</strong><br>
+ Your world. Your products. Your store.<br>
+ WhatsApp: 0786051813<br>
+ © 2026 Wesley Store. All rights reserved.
 </footer>
 
 <script>
-const STORE_WHATSAPP = "263786051813";
-const COMMISSION_RATE = 0.08;
-let category = "All";
+const WHATSAPP="263786051813";
 
-const products = [
- {name:"3 Piece Women's Fashion Set",price:15,category:"Fashion",supplier:"SHAMEKU FASHION",image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261115-WA9906.jpg",link:"https://shamekufashion.shop263.co.zw/products/3-pice-set-woman/"},
- {name:"2 Piece Shirt & Wide Pant Set",price:21,category:"Fashion",supplier:"SHAMEKU FASHION",image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261112-WA9433.jpg",link:"https://shamekufashion.shop263.co.zw/products/2-piece-shirtwide-pant-set/"},
- {name:"Little Angels Sensitive Head To Toe",price:6,category:"Beauty",supplier:"WANYASHA BRANDS",image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_sensitive_head_to_toe.jpg",link:"https://wanyashabrands.shop263.co.zw/products/little-angels-sensitive-head-to-toe/"},
- {name:"Little Angels Baby Oil",price:6,category:"Beauty",supplier:"WANYASHA BRANDS",image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_oil.jpg",link:"https://wanyashabrands.shop263.co.zw/products/little-angels-baby-oil/"},
- {name:"Dell Pro 15 Intel Core i3 Laptop",price:550,category:"Electronics",supplier:"SPELLBOUND ELECTRONICS",image:"https://media.tengavm.co.zw/products/78d4c8d0-ac97-4ed4-8d78-06d65611db8e/1d942406-ab23-4c84-87f7-752fafb06550/1796727471789_0.webp",link:"https://tengavm.co.zw/discover"}
+const products=[
+ {
+ id:1,
+ name:"3 Piece Women's Fashion Set",
+ category:"Fashion",
+ price:15,
+ supplier:"SHAMEKU FASHION",
+ image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261115-WA9906.jpg",
+ url:"https://shamekufashion.shop263.co.zw/products/3-pice-set-woman/"
+ },
+ {
+ id:2,
+ name:"2 Piece Shirt & Wide Pant Set",
+ category:"Fashion",
+ price:21,
+ supplier:"SHAMEKU FASHION",
+ image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261112-WA9433.jpg",
+ url:"https://shamekufashion.shop263.co.zw/products/2-piece-shirtwide-pant-set/"
+ },
+ {
+ id:3,
+ name:"Little Angels Sensitive Head To Toe",
+ category:"Beauty & Baby",
+ price:6,
+ supplier:"Wanyasha Brands",
+ image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_sensitive_head_to_toe.jpg",
+ url:"https://wanyashabrands.shop263.co.zw/products/little-angels-sensitive-head-to-toe/"
+ },
+ {
+ id:4,
+ name:"Little Angels Baby Oil",
+ category:"Beauty & Baby",
+ price:6,
+ supplier:"Wanyasha Brands",
+ image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_oil.jpg",
+ url:"https://wanyashabrands.shop263.co.zw/products/little-angels-baby-oil/"
+ },
+ {
+ id:5,
+ name:"Dell Pro 15 Core i3 Laptop",
+ category:"Electronics",
+ price:550,
+ supplier:"Spellbound Electronics via Tenga",
+ image:"https://media.tengavm.co.zw/products/78d4c8d0-ac97-4ed4-8d78-06d65611db8e/1d942406-ab23-4c84-87f7-752fafb06550/1796727471789_0.webp",
+ url:"https://tengavm.co.zw/product/dell-pro-15-intel-core-i3/"
+ }
 ];
 
-function renderProducts(){
- const query=document.getElementById("search").value.toLowerCase();
- const filtered=products.filter(p=>
-  (category==="All"||p.category===category)&&
-  (p.name.toLowerCase().includes(query)||p.supplier.toLowerCase().includes(query))
+let cart=[];
+let category="All";
+
+function categories(){
+ const names=["All",...new Set(products.map(p=>p.category))];
+ document.getElementById("categories").innerHTML=names.map(c=>
+ `<button class="${category===c?'active':''}" onclick="setCategory('${c}')">${c}</button>`
+ ).join("");
+}
+
+function render(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const list=products.filter(p=>
+ (category==="All"||p.category===category)&&
+ (p.name.toLowerCase().includes(q)||
+ p.supplier.toLowerCase().includes(q)||
+ p.category.toLowerCase().includes(q))
  );
- document.getElementById("productGrid").innerHTML=filtered.map((p)=>`
-  <article class="product">
-   <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/600x400/14263b/ffffff?text=Wesley+Store'">
-   <div class="product-info">
-    <h3>${p.name}</h3>
-    <div class="price">$${p.price.toFixed(2)}</div>
-    <div class="supplier">Supplier: ${p.supplier}</div>
-    <button class="btn" onclick="orderProduct(${products.indexOf(p)})">Order on WhatsApp</button>
-    <a class="view-link" href="${p.link}" target="_blank" rel="noopener">View supplier listing</a>
+
+ document.getElementById("products").innerHTML=list.length?list.map(p=>`
+ <article class="product">
+  <div class="photo">
+   <span class="stock">SUPPLIER LISTING</span>
+   <img src="${p.image}" alt="${p.name}" loading="lazy"
+    onerror="this.src='https://placehold.co/600x400/101d30/00cfff?text=Wesley+Store'">
+  </div>
+  <div class="info">
+   <div class="supplier">${p.supplier}</div>
+   <h3>${p.name}</h3>
+   <p>Supplier-listed product. Contact us to confirm current stock and options.</p>
+   <div class="price">$${p.price.toFixed(2)} <small>USD · LISTED PRICE</small></div>
+   <div class="card-actions">
+    <button class="add" onclick="add(${p.id})">Add to bag +</button>
+    <a class="source" href="${p.url}" target="_blank" rel="noopener">Supplier details ↗</a>
    </div>
-  </article>`).join("") || "<p>No products found.</p>";
+   <div class="supplier-note">Price and availability require confirmation.</div>
+  </div>
+ </article>`).join(""):'<p class="empty">No matching products found.</p>';
 }
 
-function filter(value,button){
- category=value;
- document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
- button.classList.add("active");
- renderProducts();
+function setCategory(c){category=c;categories();render()}
+
+function add(id){
+ const p=products.find(x=>x.id===id);
+ const existing=cart.find(x=>x.id===id);
+ if(existing)existing.qty++;
+ else cart.push({...p,qty:1});
+ update();
+ openCart();
 }
 
-function orderProduct(index){
- const p=products[index];
- const message=
-`Hello Wesley Store, I want to order this product:
-
-Product: ${p.name}
-Supplier: ${p.supplier}
-Listed price: $${p.price.toFixed(2)}
-
-Please confirm availability, final price and delivery.`;
- window.open("https://wa.me/"+STORE_WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
+function changeQty(id,amount){
+ const p=cart.find(x=>x.id===id);
+ if(!p)return;
+ p.qty+=amount;
+ if(p.qty<=0)cart=cart.filter(x=>x.id!==id);
+ update();
 }
 
-function registerSupplier(){
- const business=document.getElementById("business").value.trim();
- const seller=document.getElementById("seller").value.trim();
- const phone=document.getElementById("sellerPhone").value.trim();
- const items=document.getElementById("sellerProducts").value.trim();
- const location=document.getElementById("sellerLocation").value.trim();
- if(!business||!seller||!phone||!items||!location){
-  alert("Please complete all supplier details.");
+function update(){
+ document.getElementById("count").textContent=
+ cart.reduce((s,p)=>s+p.qty,0);
+ document.getElementById("total").textContent=
+ cart.reduce((s,p)=>s+p.price*p.qty,0).toFixed(2);
+
+ document.getElementById("cartItems").innerHTML=cart.length?
+ cart.map(p=>`
+ <div class="cart-line">
+  <div><b>${p.name}</b><br><small>${p.supplier}</small>
+   <div class="qty">
+    <button onclick="changeQty(${p.id},-1)">−</button>
+    ${p.qty}
+    <button onclick="changeQty(${p.id},1)">+</button>
+   </div>
+  </div>
+  <div style="text-align:right">
+   <b>$${(p.price*p.qty).toFixed(2)}</b><br>
+   <button class="remove" onclick="changeQty(${p.id},-${p.qty})">Remove</button>
+  </div>
+ </div>`).join(""):'<p class="empty">Your bag is empty. Add a product to begin.</p>';
+}
+
+function openCart(){document.getElementById("cart").classList.add("open")}
+function closeCart(){document.getElementById("cart").classList.remove("open")}
+
+function checkout(){
+ if(!cart.length){alert("Please add a product first.");return}
+ const name=document.getElementById("customer").value.trim();
+ const location=document.getElementById("location").value.trim();
+ const delivery=document.getElementById("delivery").value;
+
+ if(!name||!location){
+  alert("Please enter your name and delivery area.");
   return;
  }
+
+ const lines=cart.map(p=>
+ `${p.name}\nSupplier: ${p.supplier}\nQuantity: ${p.qty}\nListed price: $${(p.price*p.qty).toFixed(2)}\nSupplier: ${p.url}`
+ ).join("\n\n");
+
+ const total=cart.reduce((s,p)=>s+p.price*p.qty,0).toFixed(2);
+
  const message=
-`Hello Wesley Store. I want to register as a supplier.
+ `HELLO WESLEY STORE!\n\nNew shopping enquiry\nName: ${name}\nLocation: ${location}\nDelivery: ${delivery}\n\n${lines}\n\nIndicative supplier-listed subtotal: $${total}\n\nPlease confirm stock, final prices, supplier terms and delivery cost before payment.`;
 
-Business: ${business}
-Contact person: ${seller}
-WhatsApp: ${phone}
-Products and prices: ${items}
-Location: ${location}
-
-I understand Wesley Store charges 8% commission on successfully completed sales. Please send me the supplier onboarding details.`;
- window.open("https://wa.me/"+STORE_WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
+ window.open(
+  "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message),
+  "_blank"
+ );
 }
 
-renderProducts();
+categories();
+render();
+update();
 </script>
 </body>
 </html>
