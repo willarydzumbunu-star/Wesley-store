@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wesley Store | Discover More</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:#050914;color:#fff;
+ font-family:Arial,sans-serif;
+ overflow-x:hidden
+}
+:root{--blue:#00c8ff;--muted:#a4b2c9}
+header{
+ position:sticky;top:0;z-index:20;
+ display:flex;justify-content:space-between;
+ align-items:center;padding:17px 6%;
+ background:#07101eee;backdrop-filter:blur(18px);
+ border-bottom:1px solid #183653
+}
+.logo{font-size:25px;font-weight:900;color:var(--blue);
+ text-shadow:0 0 15px #00c8ff66}
+nav{display:flex;gap:22px}
+nav a{color:#c7d5e8;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--blue)}
+button{cursor:pointer}
+.cart-btn,.primary{
+ border:0;border-radius:9px;padding:12px 17px;
+ background:var(--blue);color:#00101b;font-weight:bold
+}
+.hero{
+ min-height:510px;display:flex;align-items:center;
+ padding:65px 8%;position:relative;overflow:hidden;
+ background:linear-gradient(90deg,#050914 5%,#071a32dd 60%,#07101b88),
+ url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600") center/cover
+}
+.hero-content{max-width:620px;position:relative;z-index:1}
+.tag{color:var(--blue);letter-spacing:3px;font-size:12px;margin-bottom:22px}
+.hero h1{font-size:clamp(42px,7vw,75px);line-height:1.08;margin-bottom:20px}
+.hero h1 span{color:var(--blue);text-shadow:0 0 24px #008cff}
+.hero p{color:#c0cce0;line-height:1.8;max-width:470px}
+.hero .primary{display:inline-block;margin-top:27px;text-decoration:none}
+section{padding:65px 7%}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:27px}
+.section-head h2{font-size:29px}
+.section-head span{color:var(--blue)}
+.search{
+ width:min(100%,340px);padding:14px 17px;
+ border-radius:9px;border:1px solid #254669;
+ background:#0d1a2d;color:white;font-size:15px;outline:none
+}
+.search:focus{border-color:var(--blue)}
+.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.categories button{
+ background:#101d31;color:#dceaff;
+ border:1px solid #243d5b;padding:11px 18px;
+ border-radius:25px
+}
+.categories button.active,.categories button:hover{
+ background:var(--blue);color:#00101b;border-color:var(--blue)
+}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product{
+ background:#0d182b;border:1px solid #1b3451;
+ border-radius:14px;overflow:hidden;transition:.3s
+}
+.product:hover{transform:translateY(-7px);border-color:var(--blue);
+ box-shadow:0 10px 35px #008cff25}
+.product img{width:100%;height:205px;object-fit:cover;display:block}
+.details{padding:16px}
+.category-label{font-size:11px;color:var(--blue);text-transform:uppercase;letter-spacing:1px}
+.details h3{margin:9px 0;font-size:16px}
+.desc{font-size:12px;color:var(--muted);margin-bottom:14px}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.price{font-size:20px;color:var(--blue);font-weight:bold}
+.add{
+ background:#087db2;color:white;border:0;
+ padding:10px 12px;border-radius:7px;font-weight:bold
+}
+.add:hover{background:var(--blue);color:#00101b}
+.banner{
+ margin:20px 7%;padding:45px 35px;border-radius:17px;
+ background:linear-gradient(110deg,#063b64,#075c8b,#101d38);
+ border:1px solid #1674a0
+}
+.banner h2{font-size:30px;margin-bottom:12px}
+.banner p{color:#d0eaff;line-height:1.7}
+.banner a{display:inline-block;margin-top:18px;color:#00101b;
+ background:var(--blue);padding:12px 18px;border-radius:8px;
+ text-decoration:none;font-weight:bold}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.benefit{background:#0d182b;padding:25px;border-radius:12px;
+ border:1px solid #1c3450;text-align:center}
+.benefit h3{color:var(--blue);margin-bottom:9px}
+.benefit p{font-size:13px;color:var(--muted);line-height:1.6}
+footer{text-align:center;background:#080f1d;padding:35px 15px;
+ color:#899bb5;border-top:1px solid #192e48}
+footer strong{color:var(--blue)}
+.cart{
+ display:none;position:fixed;inset:0;background:#000b;
+ z-index:50;justify-content:flex-end
+}
+.cart.open{display:flex}
+.panel{width:min(100%,420px);height:100%;background:#0b172a;
+ padding:24px;overflow:auto}
+.cart-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
+.close{background:none;color:white;border:0;font-size:30px}
+.cart-item{display:flex;justify-content:space-between;gap:12px;
+ padding:15px 0;border-bottom:1px solid #263c56}
+.cart-item small{color:var(--muted)}
+.remove{color:#ff7777;background:none;border:0;margin-top:8px}
+.total{font-size:23px;color:var(--blue);margin:25px 0}
+.checkout{width:100%;padding:16px;border:0;border-radius:9px;
+ background:#16c879;color:#001b0e;font-size:16px;font-weight:bold}
+.empty{color:var(--muted);padding:20px 0}
+.reveal{animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:550px){
+ header{padding:15px 4%}
+ .logo{font-size:20px}
+ nav{display:none}
+ .hero{min-height:430px;padding:50px 7%}
+ section{padding:45px 5%}
+ .products{gap:12px}
+ .product img{height:140px}
+ .details{padding:11px}
+ .details h3{font-size:14px}
+ .price{font-size:17px}
+ .add{padding:9px;font-size:11px}
+ .section-head{align-items:flex-start;flex-direction:column}
+ .search{width:100%}
+ .benefits{grid-template-columns:1fr}
+ .banner{margin:10px 5%;padding:30px 20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">WESLEY STORE.</div>
+ <button class="cart-btn" onclick="openCart()">
+  🛒 Cart (<span id="count">0</span>)
+ </button>
+</header>
+
+<section class="hero">
+ <div class="hero-content reveal">
+  <div class="tag">WELCOME TO THE FUTURE OF SHOPPING</div>
+  <h1>Discover.<br>Shop. <span>Enjoy.</span></h1>
+  <p>Everything you love, all in one destination.
+  Explore electronics, fashion, beauty and lifestyle products.</p>
+  <a class="primary" href="#shop">Explore Collection →</a>
+ </div>
+</section>
+
+<section id="shop">
+ <div class="section-head">
+  <h2>Explore <span>Our Store</span></h2>
+  <input class="search" id="search" placeholder="🔍 Search products..." oninput="render()">
+ </div>
+ <div class="categories" id="categories"></div>
+ <div class="products" id="products"></div>
+</section>
+
+<div class="banner reveal">
+ <h2>Shopping made simple.</h2>
+ <p>Find your favourite products and order directly through WhatsApp.</p>
+ <a href="#shop">Start Shopping →</a>
+</div>
+
+<section>
+ <div class="section-head">
+  <h2>Why Shop <span>With Us?</span></h2>
+ </div>
+ <div class="benefits">
+  <div class="benefit">
+   <h3>✦ Great Selection</h3>
+   <p>Explore products across different categories.</p>
+  </div>
+  <div class="benefit">
+   <h3>✦ Easy Ordering</h3>
+   <p>Build your cart and send your order through WhatsApp.</p>
+  </div>
+  <div class="benefit">
+   <h3>✦ Customer First</h3>
+   <p>Contact us directly with your shopping questions.</p>
+  </div>
+ </div>
+</section>
+
+<div class="cart" id="cart">
+ <div class="panel">
+  <div class="cart-top">
+   <h2>Shopping Cart 🛍️</h2>
+   <button class="close" onclick="closeCart()">×</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="total">Total: $<span id="total">0.00</span></div>
+  <button class="checkout" onclick="checkout()">Order via WhatsApp</button>
+ </div>
+</div>
+
+<footer>
+ <strong>WESLEY STORE.</strong>
+ <p style="margin-top:12px">Your world. Your style. Your store.</p>
+ <p style="margin-top:15px">© 2026 Wesley Store. All rights reserved.</p>
+</footer>
+
+<script>
+const products=[
+{id:1,name:"Premium Smartphone",category:"Electronics",price:150,desc:"Modern mobile technology",image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700"},
+{id:2,name:"Wireless Headphones",category:"Electronics",price:35,desc:"Immersive wireless sound",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"},
+{id:3,name:"Smart Watch",category:"Electronics",price:45,desc:"Technology on your wrist",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"},
+{id:4,name:"Laptop",category:"Electronics",price:450,desc:"Work, create and explore",image:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700"},
+{id:5,name:"Running Sneakers",category:"Fashion",price:55,desc:"Comfort meets style",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"},
+{id:6,name:"Fashion Backpack",category:"Fashion",price:30,desc:"Carry your essentials",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700"},
+{id:7,name:"Stylish Sunglasses",category:"Fashion",price:20,desc:"Complete your look",image:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700"},
+{id:8,name:"Luxury Perfume",category:"Beauty",price:28,desc:"A beautiful fragrance",image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=700"},
+{id:9,name:"Skincare Essentials",category:"Beauty",price:22,desc:"Everyday skincare",image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700"},
+{id:10,name:"Coffee Mug",category:"Home",price:12,desc:"Enjoy your favourite drink",image:"https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=700"},
+{id:11,name:"Modern Desk Lamp",category:"Home",price:25,desc:"Light up your workspace",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=700"},
+{id:12,name:"Football",category:"Sports",price:25,desc:"Ready for the game",image:"https://images.unsplash.com/photo-1614632537423-1e6c2e7e0c8c?w=700"}
+];
+
+let cart=[];
+let active="All";
+
+function buildCategories(){
+ const names=["All",...new Set(products.map(p=>p.category))];
+ document.getElementById("categories").innerHTML=names.map(n=>
+ `<button class="${active===n?'active':''}" onclick="filter('${n}')">${n}</button>`
+ ).join("");
+}
+
+function render(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const found=products.filter(p=>
+ (active==="All"||p.category===active)&&
+ (p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q))
+ );
+ document.getElementById("products").innerHTML=found.length?
+ found.map(p=>`
+ <article class="product">
+ <img src="${p.image}" alt="${p.name}" loading="lazy"
+ onerror="this.src='https://placehold.co/600x400/101d31/00c8ff?text=Product'">
+ <div class="details">
+ <div class="category-label">${p.category}</div>
+ <h3>${p.name}</h3>
+ <p class="desc">${p.desc}</p>
+ <div class="price-row">
+ <div class="price">$${p.price.toFixed(2)}</div>
+ <button class="add" onclick="add(${p.id})">+ Add</button>
+ </div>
+ </div>
+ </article>`).join(""):"<p>No products found.</p>";
+}
+
+function filter(n){active=n;buildCategories();render()}
+
+function add(id){
+ const item=cart.find(p=>p.id===id);
+ if(item)item.qty++;
+ else cart.push({...products.find(p=>p.id===id),qty:1});
+ update();
+}
+
+function removeItem(id){cart=cart.filter(p=>p.id!==id);update()}
+
+function update(){
+ document.getElementById("count").textContent=
+ cart.reduce((s,p)=>s+p.qty,0);
+ document.getElementById("total").textContent=
+ cart.reduce((s,p)=>s+p.price*p.qty,0).toFixed(2);
+ document.getElementById("cartItems").innerHTML=cart.length?
+ cart.map(p=>`
+ <div class="cart-item">
+ <div><b>${p.name}</b><br><small>$${p.price} × ${p.qty}</small></div>
+ <div><b>$${(p.price*p.qty).toFixed(2)}</b><br>
+ <button class="remove" onclick="removeItem(${p.id})">Remove</button></div>
+ </div>`).join(""):'<p class="empty">Your cart is empty.</p>';
+}
+
+function openCart(){document.getElementById("cart").classList.add("open")}
+function closeCart(){document.getElementById("cart").classList.remove("open")}
+
+function checkout(){
+ if(!cart.length){alert("Your cart is empty!");return}
+ const phone="REPLACE_WITH_YOUR_WHATSAPP_NUMBER";
+ if(phone.includes("REPLACE")){
+ alert("Please add your WhatsApp number in the code first.");
+ return;
+ }
+ const order=cart.map(p=>`${p.name} x ${p.qty} = $${(p.price*p.qty).toFixed(2)}`).join("\n");
+ const total=cart.reduce((s,p)=>s+p.price*p.qty,0).toFixed(2);
+ const message=`Hello Wesley Store! I would like to order:\n${order}\nTotal: $${total}`;
+ window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+}
+
+buildCategories();
+render();
+update();
+</script>
+</body>
+</html>
