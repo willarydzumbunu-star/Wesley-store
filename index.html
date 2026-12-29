@@ -1,16 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Wesley Store connects suppliers and customers in one marketplace. Suppliers list products, customers shop and buy, and sales are completed securely through the platform."><meta name="google-site-verification" content="cPSr5jQkUu2WTT__8SQui33kJn_tUGVlAhbh1idfKyQ" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wesley Store | Marketplace</title>
+<meta name="description" content="Wesley Store connects suppliers and customers in one marketplace. Suppliers list products, customers shop and buy, and sales are completed securely through the platform.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://willarydzumbunu-star.github.io/Wesley-store/">
 <meta property="og:title" content="Wesley Store | Supplier & Customer Marketplace">
 <meta property="og:description" content="Suppliers list products, customers shop and buy. Wesley Store connects both sides and earns a commission on every completed sale.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://willarydzumbunu-star.github.io/Wesley-store/">
-<title>Wesley Store | Marketplace</title><meta name="google-site-verification" content="cPSr5jQkUu2WTT__8SQui33kJn_tUGVlAhbh1idfKyQ" />
+<meta name="google-site-verification" content="cPSr5jQkUu2WTT__8SQui33kJn_tUGVlAhbh1idfKyQ" />
 <style>
 :root{--bg:#07111f;--panel:#101f32;--blue:#168cff;--cyan:#42d9ff;--white:#f5f8ff;--muted:#9aabc0;--green:#19c887}
 *{box-sizing:border-box}
@@ -23,6 +24,7 @@ nav a{color:white;text-decoration:none;margin-left:14px;font-size:13px}
 .hero h1{font-size:clamp(35px,6vw,62px);margin:0 0 15px}
 .hero h1 span{color:var(--cyan)}
 .hero p{color:#d2ddec;max-width:520px;line-height:1.7}
+.trust{color:var(--cyan)!important;font-weight:bold}
 .btn{display:inline-block;border:0;border-radius:9px;padding:13px 18px;background:var(--blue);color:white;font-weight:bold;text-decoration:none;cursor:pointer}
 .btn.secondary{background:#20344d}
 .section{padding:35px 5%}
@@ -34,12 +36,13 @@ nav a{color:white;text-decoration:none;margin-left:14px;font-size:13px}
 .filters button.active{background:var(--blue)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
 .product{background:var(--panel);border:1px solid #20364f;border-radius:14px;overflow:hidden}
-.product img{width:100%;height:190px;object-fit:cover;background:#172a40}
+.product img{width:100%;height:190px;object-fit:cover;object-position:top;background:#172a40}
 .product-info{padding:15px}
 .product h3{margin:5px 0 8px;font-size:17px}
 .price{font-size:22px;font-weight:bold;color:var(--cyan)}
 .supplier{font-size:12px;color:var(--muted);margin:8px 0 14px}
 .product .btn{width:100%;text-align:center}
+.view-link{display:block;text-align:center;margin-top:10px;color:var(--muted);font-size:13px}
 .panel{background:var(--panel);padding:22px;border:1px solid #20364f;border-radius:14px;margin-top:18px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px}
 .step{padding:17px;background:#14263b;border-radius:10px}
@@ -67,6 +70,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #2
 <section class="hero">
  <h1>Zimbabwe's Marketplace.<br><span>One Store. Many Suppliers.</span></h1>
  <p>Discover products from different suppliers. Shop directly through Wesley Store and support local businesses.</p>
+ <p class="trust">Zimbabwe suppliers • Order on WhatsApp • EcoCash accepted</p>
  <a class="btn" href="#products">Explore Products</a>
  <a class="btn secondary" href="#suppliers">Become a Supplier</a>
 </section>
@@ -139,46 +143,11 @@ const COMMISSION_RATE = 0.08;
 let category = "All";
 
 const products = [
- {
-  name:"3 Piece Women's Fashion Set",
-  price:15,
-  category:"Fashion",
-  supplier:"SHAMEKU FASHION",
-  image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261115-WA9906.jpg",
-  link:"https://shamekufashion.shop263.co.zw/products/3-pice-set-woman/"
- },
- {
-  name:"2 Piece Shirt & Wide Pant Set",
-  price:21,
-  category:"Fashion",
-  supplier:"SHAMEKU FASHION",
-  image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261112-WA9433.jpg",
-  link:"https://shamekufashion.shop263.co.zw/products/2-piece-shirtwide-pant-set/"
- },
- {
-  name:"Little Angels Sensitive Head To Toe",
-  price:6,
-  category:"Beauty",
-  supplier:"WANYASHA BRANDS",
-  image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_sensitive_head_to_toe.jpg",
-  link:"https://wanyashabrands.shop263.co.zw/products/little-angels-sensitive-head-to-toe/"
- },
- {
-  name:"Little Angels Baby Oil",
-  price:6,
-  category:"Beauty",
-  supplier:"WANYASHA BRANDS",
-  image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_oil.jpg",
-  link:"https://wanyashabrands.shop263.co.zw/products/little-angels-baby-oil/"
- },
- {
-  name:"Dell Pro 15 Intel Core i3 Laptop",
-  price:550,
-  category:"Electronics",
-  supplier:"SPELLBOUND ELECTRONICS",
-  image:"https://media.tengavm.co.zw/products/78d4c8d0-ac97-4ed4-8d78-06d65611db8e/1d942406-ab23-4c84-87f7-752fafb06550/1796727471789_0.webp",
-  link:"https://tengavm.co.zw/discover"
- }
+ {name:"3 Piece Women's Fashion Set",price:15,category:"Fashion",supplier:"SHAMEKU FASHION",image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261115-WA9906.jpg",link:"https://shamekufashion.shop263.co.zw/products/3-pice-set-woman/"},
+ {name:"2 Piece Shirt & Wide Pant Set",price:21,category:"Fashion",supplier:"SHAMEKU FASHION",image:"https://shamekufashion.shop263.co.zw/media/products/images/2026/11/IMG-20261112-WA9433.jpg",link:"https://shamekufashion.shop263.co.zw/products/2-piece-shirtwide-pant-set/"},
+ {name:"Little Angels Sensitive Head To Toe",price:6,category:"Beauty",supplier:"WANYASHA BRANDS",image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_sensitive_head_to_toe.jpg",link:"https://wanyashabrands.shop263.co.zw/products/little-angels-sensitive-head-to-toe/"},
+ {name:"Little Angels Baby Oil",price:6,category:"Beauty",supplier:"WANYASHA BRANDS",image:"https://wanyashabrands.shop263.co.zw/media/products/images/2026/11/little_angels_oil.jpg",link:"https://wanyashabrands.shop263.co.zw/products/little-angels-baby-oil/"},
+ {name:"Dell Pro 15 Intel Core i3 Laptop",price:550,category:"Electronics",supplier:"SPELLBOUND ELECTRONICS",image:"https://media.tengavm.co.zw/products/78d4c8d0-ac97-4ed4-8d78-06d65611db8e/1d942406-ab23-4c84-87f7-752fafb06550/1796727471789_0.webp",link:"https://tengavm.co.zw/discover"}
 ];
 
 function renderProducts(){
@@ -187,15 +156,15 @@ function renderProducts(){
   (category==="All"||p.category===category)&&
   (p.name.toLowerCase().includes(query)||p.supplier.toLowerCase().includes(query))
  );
- document.getElementById("productGrid").innerHTML=filtered.map((p,i)=>`
+ document.getElementById("productGrid").innerHTML=filtered.map((p)=>`
   <article class="product">
-   <img src="${p.image}" alt="${p.name}" onerror="this.src='https://placehold.co/600x400/14263b/ffffff?text=Wesley+Store'">
+   <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/600x400/14263b/ffffff?text=Wesley+Store'">
    <div class="product-info">
     <h3>${p.name}</h3>
     <div class="price">$${p.price.toFixed(2)}</div>
     <div class="supplier">Supplier: ${p.supplier}</div>
-    <a class="btn" href="${p.link}" target="_blank" rel="noopener">View supplier listing</a>
-    <button class="btn secondary" style="width:100%;margin-top:8px" onclick="orderProduct(${products.indexOf(p)})">Enquire / Order</button>
+    <button class="btn" onclick="orderProduct(${products.indexOf(p)})">Order on WhatsApp</button>
+    <a class="view-link" href="${p.link}" target="_blank" rel="noopener">View supplier listing</a>
    </div>
   </article>`).join("") || "<p>No products found.</p>";
 }
@@ -209,20 +178,14 @@ function filter(value,button){
 
 function orderProduct(index){
  const p=products[index];
- const commission=(p.price*COMMISSION_RATE).toFixed(2);
- const supplierAmount=(p.price-Number(commission)).toFixed(2);
  const message=
-`Hello Wesley Store, I want to enquire about this product:
+`Hello Wesley Store, I want to order this product:
 
 Product: ${p.name}
 Supplier: ${p.supplier}
 Listed price: $${p.price.toFixed(2)}
 
-If this sale is completed at the listed price:
-Wesley Store 8% commission: $${commission}
-Supplier balance: $${supplierAmount}
-
-Please confirm availability, final price, delivery and supplier arrangements.`;
+Please confirm availability, final price and delivery.`;
  window.open("https://wa.me/"+STORE_WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
 }
 
